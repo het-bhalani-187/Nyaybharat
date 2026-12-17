@@ -1,0 +1,1334 @@
+{
+ "schema": 1,
+ "updated": "2026-12-17",
+ "note": "Pending cases only. Daily NJDG readings (via Know More India) drive the map; the Government's Parliament tables are kept for comparison.",
+ "sources": {
+  "ls3501": {
+   "title": "Lok Sabha Unstarred Question 3501, “Pendency of Cases in Courts”, answered 13 March 2026",
+   "publisher": "Ministry of Law and Justice, Department of Justice (reply in Lok Sabha)",
+   "url": "https://www.doj.gov.in/static/uploads/2026/04/c393f1e761f310476a68fe8f1f87c16a.pdf",
+   "data_source": "National Judicial Data Grid (NJDG)",
+   "kind": "official",
+   "locator": "Question 3501 in the compilation “Lok Sabha replies, 2nd part of Budget Session 2026”",
+   "short": "Lok Sabha Q.3501, 13 Mar 2026"
+  },
+  "njdg": {
+   "title": "National Judicial Data Grid (live dashboards for district courts, High Courts, Supreme Court)",
+   "publisher": "eCommittee, Supreme Court of India / NIC",
+   "url": "https://njdg.ecourts.gov.in/",
+   "data_source": "NJDG",
+   "kind": "official",
+   "locator": "Live site; figures change daily, so use it to spot-check the latest numbers",
+   "short": "NJDG (live)"
+  },
+  "ml-dec25": {
+   "title": "Moneylife report on the Lok Sabha reply of 13 Feb 2026 (NJDG, 31 Dec 2025)",
+   "publisher": "Moneylife (news report of a Government reply)",
+   "url": "https://www.moneylife.in/article/court-case-pendency-rises-to-539-crore-supreme-court-sees-11-percentage-jump-in-one-year-govt/79667.html",
+   "data_source": "NJDG via Lok Sabha reply",
+   "kind": "secondary",
+   "locator": "Law Minister of State reply, Lok Sabha, 13 Feb 2026. Rounded figures",
+   "short": "Lok Sabha reply, 13 Feb 2026 (via Moneylife)"
+  },
+  "pw-jul26": {
+   "title": "Parliament Watch summary of Rajya Sabha proceedings, 5 Aug 2026 (Law Minister, NJDG as of 16 Jul 2026)",
+   "publisher": "Parliament Watch (summary of a statement in the Rajya Sabha)",
+   "url": "https://parliamentwatch.substack.com/p/parliamentary-proceedings-5th-august",
+   "data_source": "NJDG via Rajya Sabha statement",
+   "kind": "secondary",
+   "locator": "Stated during debate on the Supreme Court (Number of Judges) Amendment Bill, 2026. Rounded figures; check against the Rajya Sabha debate record",
+   "short": "Rajya Sabha, 5 Aug 2026 (via Parliament Watch)"
+  },
+  "sco-nov26": {
+   "title": "Supreme Court Observer, “November 2026: Pendency increases by over 1400 cases” (8 Dec 2026)",
+   "publisher": "Supreme Court Observer",
+   "url": "https://www.scobserver.in/journal/november-2026-pendency-increases-by-over-1400-cases/",
+   "data_source": "NJDG (Supreme Court dashboard)",
+   "kind": "secondary",
+   "locator": "Monthly pendency tracker. Reports NJDG changed its counting in Dec 2026",
+   "short": "Supreme Court Observer, 8 Dec 2026"
+  },
+  "jurisdiction": {
+   "title": "High Court territorial jurisdiction (which states and UTs each High Court serves)",
+   "publisher": "NyayBharat reference mapping, from each High Court’s statutory jurisdiction",
+   "url": "https://njdg.ecourts.gov.in/",
+   "data_source": "Reference mapping, not a pendency figure",
+   "kind": "reference",
+   "locator": "Used only to colour states in High Court view",
+   "short": "High Court jurisdiction"
+  },
+  "kmi": {
+   "title": "Know More India, “NJDG data”: daily readings of the NJDG district, High Court and Supreme Court dashboards",
+   "short": "daily NJDG reading (Know More India)",
+   "publisher": "Know More India, from National Judicial Data Grid data (CC BY 4.0)",
+   "url": "https://github.com/knowmoreindia/njdg-data",
+   "data_source": "National Judicial Data Grid (NJDG), daily reading",
+   "kind": "secondary",
+   "locator": "Open dataset that saves NJDG’s published figures every day. Spot-check any figure against the live NJDG"
+  }
+ },
+ "state_tables": {
+  "district": {
+   "as_of": "2026-12-16",
+   "source": "kmi",
+   "printed_total": 53500471,
+   "rows": [
+    {
+     "name": "Andaman and Nicobar Islands",
+     "ids": [
+      "an"
+     ],
+     "civil": 4404,
+     "criminal": 5007,
+     "total": 9411
+    },
+    {
+     "name": "Andhra Pradesh",
+     "ids": [
+      "ap"
+     ],
+     "civil": 438037,
+     "criminal": 502139,
+     "total": 940176
+    },
+    {
+     "name": "Arunachal Pradesh",
+     "ids": [
+      "ar"
+     ],
+     "civil": 4085,
+     "criminal": 12703,
+     "total": 16788
+    },
+    {
+     "name": "Assam",
+     "ids": [
+      "as"
+     ],
+     "civil": 117190,
+     "criminal": 491529,
+     "total": 608719
+    },
+    {
+     "name": "Bihar",
+     "ids": [
+      "br"
+     ],
+     "civil": 556824,
+     "criminal": 3268381,
+     "total": 3825205
+    },
+    {
+     "name": "Chandigarh",
+     "ids": [
+      "ch"
+     ],
+     "civil": 23883,
+     "criminal": 87886,
+     "total": 111769
+    },
+    {
+     "name": "Chhattisgarh",
+     "ids": [
+      "ct"
+     ],
+     "civil": 88344,
+     "criminal": 400344,
+     "total": 488688
+    },
+    {
+     "name": "Delhi",
+     "ids": [
+      "dl"
+     ],
+     "civil": 222380,
+     "criminal": 1537351,
+     "total": 1759731
+    },
+    {
+     "name": "Goa",
+     "ids": [
+      "ga"
+     ],
+     "civil": 28470,
+     "criminal": 33475,
+     "total": 61945
+    },
+    {
+     "name": "Gujarat",
+     "ids": [
+      "gj"
+     ],
+     "civil": 314785,
+     "criminal": 1279905,
+     "total": 1594690
+    },
+    {
+     "name": "Haryana",
+     "ids": [
+      "hr"
+     ],
+     "civil": 440700,
+     "criminal": 1066690,
+     "total": 1507390
+    },
+    {
+     "name": "Himachal Pradesh",
+     "ids": [
+      "hp"
+     ],
+     "civil": 178211,
+     "criminal": 339446,
+     "total": 517657
+    },
+    {
+     "name": "Jammu and Kashmir",
+     "ids": [
+      "jk"
+     ],
+     "civil": 128317,
+     "criminal": 251750,
+     "total": 380067
+    },
+    {
+     "name": "Ladakh",
+     "ids": [
+      "jk"
+     ],
+     "civil": 820,
+     "criminal": 1002,
+     "total": 1822
+    },
+    {
+     "name": "Jharkhand",
+     "ids": [
+      "jh"
+     ],
+     "civil": 102009,
+     "criminal": 480800,
+     "total": 582809
+    },
+    {
+     "name": "Karnataka",
+     "ids": [
+      "ka"
+     ],
+     "civil": 1042046,
+     "criminal": 1253831,
+     "total": 2295877
+    },
+    {
+     "name": "Kerala",
+     "ids": [
+      "kl"
+     ],
+     "civil": 521365,
+     "criminal": 1160679,
+     "total": 1682044
+    },
+    {
+     "name": "Lakshadweep",
+     "ids": [
+      "ld"
+     ],
+     "civil": 139,
+     "criminal": 426,
+     "total": 565
+    },
+    {
+     "name": "Madhya Pradesh",
+     "ids": [
+      "mp"
+     ],
+     "civil": 440235,
+     "criminal": 1752069,
+     "total": 2192304
+    },
+    {
+     "name": "Maharashtra",
+     "ids": [
+      "mh"
+     ],
+     "civil": 1787956,
+     "criminal": 4525251,
+     "total": 6313207
+    },
+    {
+     "name": "Manipur",
+     "ids": [
+      "mn"
+     ],
+     "civil": 9484,
+     "criminal": 5700,
+     "total": 15184
+    },
+    {
+     "name": "Meghalaya",
+     "ids": [
+      "ml"
+     ],
+     "civil": 5600,
+     "criminal": 15198,
+     "total": 20798
+    },
+    {
+     "name": "Mizoram",
+     "ids": [
+      "mz"
+     ],
+     "civil": 4632,
+     "criminal": 5700,
+     "total": 10332
+    },
+    {
+     "name": "Nagaland",
+     "ids": [
+      "nl"
+     ],
+     "civil": 860,
+     "criminal": 2816,
+     "total": 3676
+    },
+    {
+     "name": "Odisha",
+     "ids": [
+      "or"
+     ],
+     "civil": 269940,
+     "criminal": 1644944,
+     "total": 1914884
+    },
+    {
+     "name": "Puducherry",
+     "ids": [
+      "py"
+     ],
+     "civil": 11778,
+     "criminal": 26194,
+     "total": 37972
+    },
+    {
+     "name": "Punjab",
+     "ids": [
+      "pb"
+     ],
+     "civil": 379239,
+     "criminal": 648582,
+     "total": 1027821
+    },
+    {
+     "name": "Rajasthan",
+     "ids": [
+      "rj"
+     ],
+     "civil": 478271,
+     "criminal": 2278218,
+     "total": 2756489
+    },
+    {
+     "name": "Sikkim",
+     "ids": [
+      "sk"
+     ],
+     "civil": 1055,
+     "criminal": 1430,
+     "total": 2485
+    },
+    {
+     "name": "Tamil Nadu",
+     "ids": [
+      "tn"
+     ],
+     "civil": 692964,
+     "criminal": 1066458,
+     "total": 1759422
+    },
+    {
+     "name": "Telangana",
+     "ids": [
+      "tg"
+     ],
+     "civil": 346059,
+     "criminal": 679698,
+     "total": 1025757
+    },
+    {
+     "name": "Dadra and Nagar Haveli and Daman and Diu",
+     "ids": [
+      "dn",
+      "dd"
+     ],
+     "civil": 3924,
+     "criminal": 4815,
+     "total": 8739
+    },
+    {
+     "name": "Tripura",
+     "ids": [
+      "tr"
+     ],
+     "civil": 14083,
+     "criminal": 68861,
+     "total": 82944
+    },
+    {
+     "name": "Uttar Pradesh",
+     "ids": [
+      "up"
+     ],
+     "civil": 1884521,
+     "criminal": 13408779,
+     "total": 15293300
+    },
+    {
+     "name": "Uttarakhand",
+     "ids": [
+      "ut"
+     ],
+     "civil": 51334,
+     "criminal": 255310,
+     "total": 306644
+    },
+    {
+     "name": "West Bengal",
+     "ids": [
+      "wb"
+     ],
+     "civil": 664176,
+     "criminal": 3678984,
+     "total": 4343160
+    }
+   ],
+   "ref_url": "https://raw.githubusercontent.com/knowmoreindia/njdg-data/main/data/daily/2026-12.csv"
+  },
+  "high_court": {
+   "as_of": "2026-12-17",
+   "source": "kmi",
+   "printed_total": 6580048,
+   "jurisdiction_source": "jurisdiction",
+   "rows": [
+    {
+     "name": "Allahabad High Court",
+     "ids": [
+      "up"
+     ],
+     "civil": 653281,
+     "criminal": 642262,
+     "total": 1295543
+    },
+    {
+     "name": "Andhra Pradesh High Court",
+     "ids": [
+      "ap"
+     ],
+     "civil": 209105,
+     "criminal": 44779,
+     "total": 253884
+    },
+    {
+     "name": "Bombay High Court",
+     "ids": [
+      "mh",
+      "ga",
+      "dn",
+      "dd"
+     ],
+     "civil": 526619,
+     "criminal": 121102,
+     "total": 647721
+    },
+    {
+     "name": "Calcutta High Court",
+     "ids": [
+      "wb",
+      "an"
+     ],
+     "civil": 164977,
+     "criminal": 31953,
+     "total": 196930
+    },
+    {
+     "name": "Chhattisgarh High Court",
+     "ids": [
+      "ct"
+     ],
+     "civil": 51300,
+     "criminal": 24752,
+     "total": 76052
+    },
+    {
+     "name": "Delhi High Court",
+     "ids": [
+      "dl"
+     ],
+     "civil": 95460,
+     "criminal": 34757,
+     "total": 130217
+    },
+    {
+     "name": "Gauhati High Court",
+     "ids": [
+      "as",
+      "ar",
+      "nl",
+      "mz"
+     ],
+     "civil": 49039,
+     "criminal": 18357,
+     "total": 67396
+    },
+    {
+     "name": "Gujarat High Court",
+     "ids": [
+      "gj"
+     ],
+     "civil": 117302,
+     "criminal": 60915,
+     "total": 178217
+    },
+    {
+     "name": "Himachal Pradesh High Court",
+     "ids": [
+      "hp"
+     ],
+     "civil": 90447,
+     "criminal": 14083,
+     "total": 104530
+    },
+    {
+     "name": "Jammu & Kashmir and Ladakh High Court",
+     "ids": [
+      "jk"
+     ],
+     "civil": 34678,
+     "criminal": 9993,
+     "total": 44671
+    },
+    {
+     "name": "Jharkhand High Court",
+     "ids": [
+      "jh"
+     ],
+     "civil": 35555,
+     "criminal": 40627,
+     "total": 76182
+    },
+    {
+     "name": "Karnataka High Court",
+     "ids": [
+      "ka"
+     ],
+     "civil": 267454,
+     "criminal": 58047,
+     "total": 325501
+    },
+    {
+     "name": "Kerala High Court",
+     "ids": [
+      "kl",
+      "ld"
+     ],
+     "civil": 194208,
+     "criminal": 50942,
+     "total": 245150
+    },
+    {
+     "name": "Madhya Pradesh High Court",
+     "ids": [
+      "mp"
+     ],
+     "civil": 292290,
+     "criminal": 196716,
+     "total": 489006
+    },
+    {
+     "name": "Madras High Court",
+     "ids": [
+      "tn",
+      "py"
+     ],
+     "civil": 484129,
+     "criminal": 86540,
+     "total": 570669
+    },
+    {
+     "name": "Manipur High Court",
+     "ids": [
+      "mn"
+     ],
+     "civil": 5649,
+     "criminal": 1012,
+     "total": 6661
+    },
+    {
+     "name": "Meghalaya High Court",
+     "ids": [
+      "ml"
+     ],
+     "civil": 1561,
+     "criminal": 615,
+     "total": 2176
+    },
+    {
+     "name": "Orissa High Court",
+     "ids": [
+      "or"
+     ],
+     "civil": 136602,
+     "criminal": 46019,
+     "total": 182621
+    },
+    {
+     "name": "Patna High Court",
+     "ids": [
+      "br"
+     ],
+     "civil": 116852,
+     "criminal": 108734,
+     "total": 225586
+    },
+    {
+     "name": "Punjab & Haryana High Court",
+     "ids": [
+      "pb",
+      "hr",
+      "ch"
+     ],
+     "civil": 252187,
+     "criminal": 168035,
+     "total": 420222
+    },
+    {
+     "name": "Rajasthan High Court",
+     "ids": [
+      "rj"
+     ],
+     "civil": 518336,
+     "criminal": 204668,
+     "total": 723004
+    },
+    {
+     "name": "Sikkim High Court",
+     "ids": [
+      "sk"
+     ],
+     "civil": 259,
+     "criminal": 103,
+     "total": 362
+    },
+    {
+     "name": "Telangana High Court",
+     "ids": [
+      "tg"
+     ],
+     "civil": 210670,
+     "criminal": 39571,
+     "total": 250241
+    },
+    {
+     "name": "Tripura High Court",
+     "ids": [
+      "tr"
+     ],
+     "civil": 1486,
+     "criminal": 353,
+     "total": 1839
+    },
+    {
+     "name": "Uttarakhand High Court",
+     "ids": [
+      "ut"
+     ],
+     "civil": 35434,
+     "criminal": 30233,
+     "total": 65667
+    }
+   ],
+   "ref_url": "https://raw.githubusercontent.com/knowmoreindia/njdg-data/main/data/high-courts/courts.csv"
+  }
+ },
+ "national_series": {
+  "district": [
+   {
+    "as_of": "2025-12-31",
+    "pending": 47600000,
+    "rounded": true,
+    "source": "ml-dec25"
+   },
+   {
+    "as_of": "2026-03-09",
+    "pending": 49562229,
+    "source": "ls3501"
+   },
+   {
+    "as_of": "2026-07-16",
+    "pending": 49800000,
+    "rounded": true,
+    "source": "pw-jul26"
+   },
+   {
+    "as_of": "2026-12-16",
+    "pending": 53500471,
+    "civil": 11258120,
+    "criminal": 42242351,
+    "ref_url": "https://raw.githubusercontent.com/knowmoreindia/njdg-data/main/data/daily/2026-12.csv",
+    "source": "kmi",
+    "live": true
+   }
+  ],
+  "high_court": [
+   {
+    "as_of": "2025-12-31",
+    "pending": 6366000,
+    "rounded": true,
+    "source": "ml-dec25"
+   },
+   {
+    "as_of": "2026-03-09",
+    "pending": 6361340,
+    "civil": 4463188,
+    "criminal": 1898152,
+    "source": "ls3501"
+   },
+   {
+    "as_of": "2026-07-16",
+    "pending": 6472000,
+    "rounded": true,
+    "source": "pw-jul26"
+   },
+   {
+    "as_of": "2026-12-17",
+    "pending": 6580048,
+    "civil": 4544880,
+    "criminal": 2035168,
+    "ref_url": "https://raw.githubusercontent.com/knowmoreindia/njdg-data/main/data/high-courts/courts.csv",
+    "source": "kmi",
+    "live": true
+   }
+  ],
+  "supreme_court": [
+   {
+    "as_of": "2025-12-31",
+    "pending": 92101,
+    "source": "ml-dec25"
+   },
+   {
+    "as_of": "2026-03-09",
+    "pending": 92755,
+    "civil": 73056,
+    "criminal": 19699,
+    "source": "ls3501"
+   },
+   {
+    "as_of": "2026-07-16",
+    "pending": 96024,
+    "source": "pw-jul26"
+   },
+   {
+    "as_of": "2026-10-31",
+    "pending": 96987,
+    "source": "sco-nov26"
+   },
+   {
+    "as_of": "2026-11-30",
+    "pending": 98401,
+    "source": "sco-nov26"
+   },
+   {
+    "as_of": "2026-12-07",
+    "pending": 87410,
+    "source": "sco-nov26",
+    "note": "Reported by the Supreme Court Observer after a change in how NJDG counts. Daily NJDG readings from 16 Dec are back near 98,900."
+   },
+   {
+    "as_of": "2026-12-17",
+    "pending": 98741,
+    "civil": 75723,
+    "criminal": 23018,
+    "source": "kmi",
+    "live": true,
+    "ref_url": "https://raw.githubusercontent.com/knowmoreindia/njdg-data/main/data/supreme-court/history.csv"
+   }
+  ]
+ },
+ "stale_after_days": 4,
+ "official_snapshots": {
+  "district": {
+   "as_of": "2026-03-09",
+   "source": "ls3501",
+   "printed_total": 49562229,
+   "rows": [
+    {
+     "name": "Andaman and Nicobar Islands",
+     "ids": [
+      "an"
+     ],
+     "civil": 4031,
+     "criminal": 4501,
+     "total": 8532
+    },
+    {
+     "name": "Andhra Pradesh",
+     "ids": [
+      "ap"
+     ],
+     "civil": 436522,
+     "criminal": 511287,
+     "total": 947809
+    },
+    {
+     "name": "Arunachal Pradesh",
+     "ids": [
+      "ar"
+     ],
+     "civil": 3621,
+     "criminal": 12145,
+     "total": 15766
+    },
+    {
+     "name": "Assam",
+     "ids": [
+      "as"
+     ],
+     "civil": 113792,
+     "criminal": 463784,
+     "total": 577576
+    },
+    {
+     "name": "Bihar",
+     "ids": [
+      "br"
+     ],
+     "civil": 538592,
+     "criminal": 3177552,
+     "total": 3716144
+    },
+    {
+     "name": "Chandigarh",
+     "ids": [
+      "ch"
+     ],
+     "civil": 22839,
+     "criminal": 78400,
+     "total": 101239
+    },
+    {
+     "name": "Chhattisgarh",
+     "ids": [
+      "ct"
+     ],
+     "civil": 87413,
+     "criminal": 403750,
+     "total": 491163
+    },
+    {
+     "name": "Delhi",
+     "ids": [
+      "dl"
+     ],
+     "civil": 217341,
+     "criminal": 1383042,
+     "total": 1600383
+    },
+    {
+     "name": "Goa",
+     "ids": [
+      "ga"
+     ],
+     "civil": 28169,
+     "criminal": 33820,
+     "total": 61989
+    },
+    {
+     "name": "Gujarat",
+     "ids": [
+      "gj"
+     ],
+     "civil": 325786,
+     "criminal": 1641937,
+     "total": 1967723
+    },
+    {
+     "name": "Haryana",
+     "ids": [
+      "hr"
+     ],
+     "civil": 427948,
+     "criminal": 1112559,
+     "total": 1540507
+    },
+    {
+     "name": "Himachal Pradesh",
+     "ids": [
+      "hp"
+     ],
+     "civil": 178567,
+     "criminal": 443609,
+     "total": 622176
+    },
+    {
+     "name": "Jammu and Kashmir and Ladakh",
+     "ids": [
+      "jk"
+     ],
+     "civil": 119520,
+     "criminal": 232165,
+     "total": 351685
+    },
+    {
+     "name": "Jharkhand",
+     "ids": [
+      "jh"
+     ],
+     "civil": 96274,
+     "criminal": 474955,
+     "total": 571229
+    },
+    {
+     "name": "Karnataka",
+     "ids": [
+      "ka"
+     ],
+     "civil": 1056085,
+     "criminal": 1334144,
+     "total": 2390229
+    },
+    {
+     "name": "Kerala",
+     "ids": [
+      "kl"
+     ],
+     "civil": 541843,
+     "criminal": 1259672,
+     "total": 1801515
+    },
+    {
+     "name": "Ladakh",
+     "ids": [
+      "jk"
+     ],
+     "civil": 789,
+     "criminal": 842,
+     "total": 1631
+    },
+    {
+     "name": "Lakshadweep",
+     "ids": [
+      "ld"
+     ],
+     "civil": 151,
+     "criminal": 406,
+     "total": 557
+    },
+    {
+     "name": "Madhya Pradesh",
+     "ids": [
+      "mp"
+     ],
+     "civil": 426046,
+     "criminal": 1691148,
+     "total": 2117194
+    },
+    {
+     "name": "Maharashtra",
+     "ids": [
+      "mh"
+     ],
+     "civil": 1766653,
+     "criminal": 4310083,
+     "total": 6076736
+    },
+    {
+     "name": "Manipur",
+     "ids": [
+      "mn"
+     ],
+     "civil": 9157,
+     "criminal": 4938,
+     "total": 14095
+    },
+    {
+     "name": "Meghalaya",
+     "ids": [
+      "ml"
+     ],
+     "civil": 4917,
+     "criminal": null,
+     "total": 16671,
+     "note": "Civil/criminal split not legible in the published table; total is as printed."
+    },
+    {
+     "name": "Mizoram",
+     "ids": [
+      "mz"
+     ],
+     "civil": 4028,
+     "criminal": 3319,
+     "total": 7347
+    },
+    {
+     "name": "Nagaland",
+     "ids": [
+      "nl"
+     ],
+     "civil": 1043,
+     "criminal": 2876,
+     "total": 3919
+    },
+    {
+     "name": "Odisha",
+     "ids": [
+      "or"
+     ],
+     "civil": 269938,
+     "criminal": 1547258,
+     "total": 1817196
+    },
+    {
+     "name": "Puducherry",
+     "ids": [
+      "py"
+     ],
+     "civil": 11757,
+     "criminal": 24657,
+     "total": 36414
+    },
+    {
+     "name": "Punjab",
+     "ids": [
+      "pb"
+     ],
+     "civil": 363976,
+     "criminal": 608245,
+     "total": 972221
+    },
+    {
+     "name": "Rajasthan",
+     "ids": [
+      "rj"
+     ],
+     "civil": 514668,
+     "criminal": 2162933,
+     "total": 2677601
+    },
+    {
+     "name": "Sikkim",
+     "ids": [
+      "sk"
+     ],
+     "civil": 933,
+     "criminal": 1339,
+     "total": 2272
+    },
+    {
+     "name": "Tamil Nadu",
+     "ids": [
+      "tn"
+     ],
+     "civil": 704363,
+     "criminal": 1064754,
+     "total": 1769117
+    },
+    {
+     "name": "Telangana",
+     "ids": [
+      "tg"
+     ],
+     "civil": 339582,
+     "criminal": 651905,
+     "total": 991487
+    },
+    {
+     "name": "Dadra and Nagar Haveli and Daman and Diu",
+     "ids": [
+      "dn",
+      "dd"
+     ],
+     "civil": 3681,
+     "criminal": 4702,
+     "total": 8383
+    },
+    {
+     "name": "Tripura",
+     "ids": [
+      "tr"
+     ],
+     "civil": 13524,
+     "criminal": 52082,
+     "total": 65606
+    },
+    {
+     "name": "Uttar Pradesh",
+     "ids": [
+      "up"
+     ],
+     "civil": 1843158,
+     "criminal": 10161311,
+     "total": 12004469
+    },
+    {
+     "name": "Uttarakhand",
+     "ids": [
+      "ut"
+     ],
+     "civil": 48932,
+     "criminal": 262101,
+     "total": 311033
+    },
+    {
+     "name": "West Bengal",
+     "ids": [
+      "wb"
+     ],
+     "civil": 642234,
+     "criminal": 3260381,
+     "total": 3902615
+    }
+   ]
+  },
+  "high_court": {
+   "as_of": "2026-03-09",
+   "source": "ls3501",
+   "printed_total": 6361340,
+   "jurisdiction_source": "jurisdiction",
+   "rows": [
+    {
+     "name": "Allahabad High Court",
+     "ids": [
+      "up"
+     ],
+     "civil": 617265,
+     "criminal": 576081,
+     "total": 1193346
+    },
+    {
+     "name": "Bombay High Court",
+     "ids": [
+      "mh",
+      "ga",
+      "dn",
+      "dd"
+     ],
+     "civil": 546634,
+     "criminal": 115416,
+     "total": 662050
+    },
+    {
+     "name": "Calcutta High Court",
+     "ids": [
+      "wb",
+      "an"
+     ],
+     "civil": 172454,
+     "criminal": 32179,
+     "total": 204633
+    },
+    {
+     "name": "Gauhati High Court",
+     "ids": [
+      "as",
+      "ar",
+      "nl",
+      "mz"
+     ],
+     "civil": 47555,
+     "criminal": 16954,
+     "total": 64509
+    },
+    {
+     "name": "Telangana High Court",
+     "ids": [
+      "tg"
+     ],
+     "civil": 204131,
+     "criminal": 32376,
+     "total": 236507
+    },
+    {
+     "name": "Andhra Pradesh High Court",
+     "ids": [
+      "ap"
+     ],
+     "civil": 206581,
+     "criminal": 42278,
+     "total": 248859
+    },
+    {
+     "name": "Chhattisgarh High Court",
+     "ids": [
+      "ct"
+     ],
+     "civil": 52888,
+     "criminal": 22463,
+     "total": 75351
+    },
+    {
+     "name": "Delhi High Court",
+     "ids": [
+      "dl"
+     ],
+     "civil": 93069,
+     "criminal": 32893,
+     "total": 125962
+    },
+    {
+     "name": "Gujarat High Court",
+     "ids": [
+      "gj"
+     ],
+     "civil": 116691,
+     "criminal": 57849,
+     "total": 174540
+    },
+    {
+     "name": "Himachal Pradesh High Court",
+     "ids": [
+      "hp"
+     ],
+     "civil": 90576,
+     "criminal": 13542,
+     "total": 104118
+    },
+    {
+     "name": "Jammu & Kashmir and Ladakh High Court",
+     "ids": [
+      "jk"
+     ],
+     "civil": 33869,
+     "criminal": 9321,
+     "total": 43190
+    },
+    {
+     "name": "Jharkhand High Court",
+     "ids": [
+      "jh"
+     ],
+     "civil": 32269,
+     "criminal": 40890,
+     "total": 73159
+    },
+    {
+     "name": "Karnataka High Court",
+     "ids": [
+      "ka"
+     ],
+     "civil": 274093,
+     "criminal": 57016,
+     "total": 331109
+    },
+    {
+     "name": "Kerala High Court",
+     "ids": [
+      "kl",
+      "ld"
+     ],
+     "civil": 200587,
+     "criminal": 47131,
+     "total": 247718
+    },
+    {
+     "name": "Madhya Pradesh High Court",
+     "ids": [
+      "mp"
+     ],
+     "civil": 283994,
+     "criminal": 194767,
+     "total": 478761
+    },
+    {
+     "name": "Manipur High Court",
+     "ids": [
+      "mn"
+     ],
+     "civil": 5140,
+     "criminal": 891,
+     "total": 6031
+    },
+    {
+     "name": "Meghalaya High Court",
+     "ids": [
+      "ml"
+     ],
+     "civil": 1351,
+     "criminal": 432,
+     "total": 1783
+    },
+    {
+     "name": "Punjab & Haryana High Court",
+     "ids": [
+      "pb",
+      "hr",
+      "ch"
+     ],
+     "civil": 255401,
+     "criminal": 165653,
+     "total": 421054
+    },
+    {
+     "name": "Rajasthan High Court",
+     "ids": [
+      "rj"
+     ],
+     "civil": 479427,
+     "criminal": 192415,
+     "total": 671842
+    },
+    {
+     "name": "Sikkim High Court",
+     "ids": [
+      "sk"
+     ],
+     "civil": 208,
+     "criminal": 88,
+     "total": 296
+    },
+    {
+     "name": "Tripura High Court",
+     "ids": [
+      "tr"
+     ],
+     "civil": 1106,
+     "criminal": 283,
+     "total": 1389
+    },
+    {
+     "name": "Uttarakhand High Court",
+     "ids": [
+      "ut"
+     ],
+     "civil": 33735,
+     "criminal": 27092,
+     "total": 60827
+    },
+    {
+     "name": "Madras High Court",
+     "ids": [
+      "tn",
+      "py"
+     ],
+     "civil": 477589,
+     "criminal": 75555,
+     "total": 553144
+    },
+    {
+     "name": "Orissa High Court",
+     "ids": [
+      "or"
+     ],
+     "civil": 122040,
+     "criminal": 41487,
+     "total": 163527
+    },
+    {
+     "name": "Patna High Court",
+     "ids": [
+      "br"
+     ],
+     "civil": 114535,
+     "criminal": 103100,
+     "total": 217635
+    }
+   ]
+  }
+ }
+}
