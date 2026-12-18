@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "note": "Pending cases only. Daily NJDG readings (via Know More India) drive the map; the Government's Parliament tables are kept for comparison.",
  "sources": {
   "ls3501": {
@@ -402,9 +402,9 @@
    "ref_url": "https://raw.githubusercontent.com/knowmoreindia/njdg-data/main/data/daily/2026-12.csv"
   },
   "high_court": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "source": "kmi",
-   "printed_total": 6580048,
+   "printed_total": 6575829,
    "jurisdiction_source": "jurisdiction",
    "rows": [
     {
@@ -412,18 +412,18 @@
      "ids": [
       "up"
      ],
-     "civil": 653281,
-     "criminal": 642262,
-     "total": 1295543
+     "civil": 653400,
+     "criminal": 642089,
+     "total": 1295489
     },
     {
      "name": "Andhra Pradesh High Court",
      "ids": [
       "ap"
      ],
-     "civil": 209105,
-     "criminal": 44779,
-     "total": 253884
+     "civil": 209118,
+     "criminal": 44806,
+     "total": 253924
     },
     {
      "name": "Bombay High Court",
@@ -433,9 +433,9 @@
       "dn",
       "dd"
      ],
-     "civil": 526619,
-     "criminal": 121102,
-     "total": 647721
+     "civil": 526818,
+     "criminal": 121135,
+     "total": 647953
     },
     {
      "name": "Calcutta High Court",
@@ -443,27 +443,27 @@
       "wb",
       "an"
      ],
-     "civil": 164977,
-     "criminal": 31953,
-     "total": 196930
+     "civil": 164920,
+     "criminal": 31902,
+     "total": 196822
     },
     {
      "name": "Chhattisgarh High Court",
      "ids": [
       "ct"
      ],
-     "civil": 51300,
-     "criminal": 24752,
-     "total": 76052
+     "civil": 51341,
+     "criminal": 24754,
+     "total": 76095
     },
     {
      "name": "Delhi High Court",
      "ids": [
       "dl"
      ],
-     "civil": 95460,
-     "criminal": 34757,
-     "total": 130217
+     "civil": 95694,
+     "criminal": 34894,
+     "total": 130588
     },
     {
      "name": "Gauhati High Court",
@@ -473,54 +473,54 @@
       "nl",
       "mz"
      ],
-     "civil": 49039,
-     "criminal": 18357,
-     "total": 67396
+     "civil": 49060,
+     "criminal": 18313,
+     "total": 67373
     },
     {
      "name": "Gujarat High Court",
      "ids": [
       "gj"
      ],
-     "civil": 117302,
-     "criminal": 60915,
-     "total": 178217
+     "civil": 117301,
+     "criminal": 60863,
+     "total": 178164
     },
     {
      "name": "Himachal Pradesh High Court",
      "ids": [
       "hp"
      ],
-     "civil": 90447,
-     "criminal": 14083,
-     "total": 104530
+     "civil": 90384,
+     "criminal": 14087,
+     "total": 104471
     },
     {
      "name": "Jammu & Kashmir and Ladakh High Court",
      "ids": [
       "jk"
      ],
-     "civil": 34678,
-     "criminal": 9993,
-     "total": 44671
+     "civil": 34685,
+     "criminal": 10008,
+     "total": 44693
     },
     {
      "name": "Jharkhand High Court",
      "ids": [
       "jh"
      ],
-     "civil": 35555,
-     "criminal": 40627,
-     "total": 76182
+     "civil": 35569,
+     "criminal": 40684,
+     "total": 76253
     },
     {
      "name": "Karnataka High Court",
      "ids": [
       "ka"
      ],
-     "civil": 267454,
-     "criminal": 58047,
-     "total": 325501
+     "civil": 261455,
+     "criminal": 58270,
+     "total": 319725
     },
     {
      "name": "Kerala High Court",
@@ -528,18 +528,18 @@
       "kl",
       "ld"
      ],
-     "civil": 194208,
-     "criminal": 50942,
-     "total": 245150
+     "civil": 194069,
+     "criminal": 50826,
+     "total": 244895
     },
     {
      "name": "Madhya Pradesh High Court",
      "ids": [
       "mp"
      ],
-     "civil": 292290,
-     "criminal": 196716,
-     "total": 489006
+     "civil": 292248,
+     "criminal": 196651,
+     "total": 488899
     },
     {
      "name": "Madras High Court",
@@ -547,45 +547,45 @@
       "tn",
       "py"
      ],
-     "civil": 484129,
-     "criminal": 86540,
-     "total": 570669
+     "civil": 484439,
+     "criminal": 86690,
+     "total": 571129
     },
     {
      "name": "Manipur High Court",
      "ids": [
       "mn"
      ],
-     "civil": 5649,
-     "criminal": 1012,
-     "total": 6661
+     "civil": 5668,
+     "criminal": 1022,
+     "total": 6690
     },
     {
      "name": "Meghalaya High Court",
      "ids": [
       "ml"
      ],
-     "civil": 1561,
-     "criminal": 615,
-     "total": 2176
+     "civil": 1570,
+     "criminal": 618,
+     "total": 2188
     },
     {
      "name": "Orissa High Court",
      "ids": [
       "or"
      ],
-     "civil": 136602,
-     "criminal": 46019,
-     "total": 182621
+     "civil": 136718,
+     "criminal": 45911,
+     "total": 182629
     },
     {
      "name": "Patna High Court",
      "ids": [
       "br"
      ],
-     "civil": 116852,
-     "criminal": 108734,
-     "total": 225586
+     "civil": 116822,
+     "criminal": 108898,
+     "total": 225720
     },
     {
      "name": "Punjab & Haryana High Court",
@@ -603,9 +603,9 @@
      "ids": [
       "rj"
      ],
-     "civil": 518336,
-     "criminal": 204668,
-     "total": 723004
+     "civil": 518702,
+     "criminal": 204788,
+     "total": 723490
     },
     {
      "name": "Sikkim High Court",
@@ -621,27 +621,27 @@
      "ids": [
       "tg"
      ],
-     "civil": 210670,
-     "criminal": 39571,
-     "total": 250241
+     "civil": 210850,
+     "criminal": 39618,
+     "total": 250468
     },
     {
      "name": "Tripura High Court",
      "ids": [
       "tr"
      ],
-     "civil": 1486,
+     "civil": 1491,
      "criminal": 353,
-     "total": 1839
+     "total": 1844
     },
     {
      "name": "Uttarakhand High Court",
      "ids": [
       "ut"
      ],
-     "civil": 35434,
-     "criminal": 30233,
-     "total": 65667
+     "civil": 35483,
+     "criminal": 30260,
+     "total": 65743
     }
    ],
    "ref_url": "https://raw.githubusercontent.com/knowmoreindia/njdg-data/main/data/high-courts/courts.csv"
@@ -697,10 +697,10 @@
     "source": "pw-jul26"
    },
    {
-    "as_of": "2026-12-17",
-    "pending": 6580048,
-    "civil": 4544880,
-    "criminal": 2035168,
+    "as_of": "2026-12-18",
+    "pending": 6575829,
+    "civil": 4540251,
+    "criminal": 2035578,
     "ref_url": "https://raw.githubusercontent.com/knowmoreindia/njdg-data/main/data/high-courts/courts.csv",
     "source": "kmi",
     "live": true
@@ -741,10 +741,10 @@
     "note": "Reported by the Supreme Court Observer after a change in how NJDG counts. Daily NJDG readings from 16 Dec are back near 98,900."
    },
    {
-    "as_of": "2026-12-17",
-    "pending": 98741,
-    "civil": 75723,
-    "criminal": 23018,
+    "as_of": "2026-12-18",
+    "pending": 98407,
+    "civil": 75540,
+    "criminal": 22867,
     "source": "kmi",
     "live": true,
     "ref_url": "https://raw.githubusercontent.com/knowmoreindia/njdg-data/main/data/supreme-court/history.csv"
